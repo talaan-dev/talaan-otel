@@ -7,7 +7,7 @@ change history. A `tracing` layer that exports spans over OTLP/HTTP, configured 
 
 ```toml
 [dependencies]
-talaan-otel = { git = "https://github.com/talaan-dev/talaan-otel", tag = "v0.1.0" }
+talaan-otel = { git = "https://github.com/talaan-dev/talaan-otel", tag = "v0.2.0" }
 ```
 
 License: Apache-2.0
