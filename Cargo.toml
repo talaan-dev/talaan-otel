@@ -1,0 +1,18 @@
+[package]
+name = "talaan-otel"
+description = "OpenTelemetry (OTLP/HTTP) trace export for Talaan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+repository = "https://github.com/talaan-dev/talaan-otel"
+readme = "README.md"
+keywords = ["ldap", "directory", "talaan"]
+
+[dependencies]
+opentelemetry = "0.33.1"
+opentelemetry-otlp = { version = "0.33.1", default-features = false, features = ["http-proto", "reqwest-blocking-client", "trace"] }
+opentelemetry_sdk = "0.33.1"
+tracing = "0.1.44"
+tracing-opentelemetry = "0.34.0"
+tracing-subscriber = { version = "0.3.23", features = ["json", "env-filter"] }
